@@ -1,21 +1,10 @@
 # HireTrail
 
-Job application tracker: Kanban board, notes, resumes with PDF export, analytics, dark mode.
+A full-stack job application tracker with a drag-and-drop Kanban board, notes, resume builder with PDF export, analytics and dark mode.
 
-## Backend
-```
-cd backend
-npm install
-cp .env.example .env      # fill in DB values + JWT_SECRET
-npm run db:init
-npm run dev               # http://localhost:5000
-```
+**Live demo:** https://hiretrail-eight.vercel.app
+**Demo login:** chandrakala@gmail.com / Chandrakala#05
 
-## Frontend
-```
-cd frontend
-npm install
-cp .env.example .env      # VITE_API_URL=http://localhost:5000/api
-npm run dev               # http://localhost:5173
-```
-Without RESEND_API_KEY the email verification link is printed in the backend terminal.
+Note: the backend runs on a free tier, so the first load can take up to a minute to wake up.
+
+**Tech stack:** React, Vite, Node.js, Express, PostgreSQL, JWT, deployed on Vercel, Render and Neon.
